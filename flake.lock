@@ -3,13 +3,13 @@
     "appimage-file": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-K+9AW0BGRxk7ysdSPasc3yHcDJYw9amazjT1jOLkvKQ=",
+        "narHash": "sha256-po7nqe8XqnenW0CRS2QVGikm8ZyCwojmZZETtF29WmY=",
         "type": "file",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.14.0/solidcraft-0.14.0-linux-x86_64.AppImage"
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.53.0/solidcraft-0.53.0-linux-x86_64.AppImage"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.14.0/solidcraft-0.14.0-linux-x86_64.AppImage"
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.53.0/solidcraft-0.53.0-linux-x86_64.AppImage"
       }
     },
     "nixpkgs": {

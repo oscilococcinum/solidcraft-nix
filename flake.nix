@@ -1,8 +1,8 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     appimage-file = {
-      url = "https://github.com/tangency-labs/solidcraft/releases/download/v0.53.0/solidcraft-0.53.0-linux-x86_64.AppImage";
+      url = "https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-linux-x86_64.AppImage";
       flake = false;
     };
   };
@@ -21,7 +21,7 @@
               solidcraft-appimage = pkgs.callPackage (import ./package/appimage-default.nix) {
                 src = inputs.appimage-file;
                 pname = "solidcraft";
-                version = "0.53.0";
+                version = "0.57.0";
               };
               default = solidcraft-appimage;
             };

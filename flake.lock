@@ -3,27 +3,27 @@
     "appimage-file": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-po7nqe8XqnenW0CRS2QVGikm8ZyCwojmZZETtF29WmY=",
+        "narHash": "sha256-gFAXXhcfLd6QOr1YSoCdePhcbLeJSRMa2TRA6okPAik=",
         "type": "file",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.53.0/solidcraft-0.53.0-linux-x86_64.AppImage"
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-linux-x86_64.AppImage"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.53.0/solidcraft-0.53.0-linux-x86_64.AppImage"
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-linux-x86_64.AppImage"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1785104993,
-        "narHash": "sha256-eKbrvPoAOFutbYMdbB3r5EQVmFxKv24iKqHPPUXA0gM=",
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "8623c4c20aa4ca2f5fb81510d2944066c3fb0d96",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
